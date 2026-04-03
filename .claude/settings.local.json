@@ -1,0 +1,33 @@
+{
+  "env": {
+    "CLAUDE_CODE_EXPERIMENTAL_AGENT_TEAMS": "1"
+  },
+  "permissions": {
+    "allow": [
+      "Bash(pip show:*)",
+      "Bash(.venv\\\\Scripts\\\\python.exe:*)",
+      "Bash(pytest:*)",
+      "Bash(\"C:\\\\code\\\\project\\\\mc_app_test\\\\com\\\\fj\\\\src\\\\page\\\\首页\\\\BucketSwitchPage.py\":*)",
+      "Bash(\"C:\\\\code\\\\project\\\\mc_app_test\\\\com\\\\fj\\\\src\\\\resources\\\\pages\\\\首页\\\\BucketSwitchPage.yaml\":*)",
+      "Bash(mkdir:*)",
+      "Bash(ls:*)",
+      "Bash(find:*)",
+      "Bash(\"com/fj/conftest.py\":*)",
+      "Bash(python -c \"import pytest, sys; sys.path.insert\\(0, ''''.''''\\); print\\(pytest.__version__\\)\")",
+      "Bash(fi)",
+      "Bash(done)",
+      "Bash(/c/code/project/mc_app_test/com/fj/src/flow/BootstrapFlow.py:*)",
+      "Bash(/c/code/project/mc_app_test/com/fj/src/page/首页/BootstrapPage.py:*)",
+      "Bash(/c/code/project/mc_app_test/com/fj/src/test/首页功能/TestBootstrap.py:*)",
+      "mcp__ide__getDiagnostics",
+      "Bash(grep:*)",
+      "Bash(cmd:*)",
+      "Bash(.venv/Scripts/python:*)",
+      "Bash(cat:*)",
+      "Bash(rm:*)",
+      "Bash(mv:*)",
+      "WebSearch",
+      "Bash(git add:*)"
+    ]
+  }
+}
